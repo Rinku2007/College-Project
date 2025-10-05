@@ -158,7 +158,7 @@ The **Enhanced Online Examination System** is a robust Java application designed
 #### 👨‍🎓 **Student Accounts**
 | Username | Password | Description |
 |----------|----------|-------------|
-| `arya` | `arya@119` | Primary test student account |
+| `rinku` | `rinku@123` | Primary test student account |
 | `user` | `user123` | Secondary student account |
 | `john` | `john123` | Additional test account |
 | `alice` | `alice123` | Additional test account |
@@ -291,10 +291,10 @@ enhanced-online-exam-system/
    ENHANCED ONLINE EXAMINATION SYSTEM
 =============================================================
 
-Enter username: arya
+Enter username: rinku
 Enter password: ****
 
-[SUCCESS] Login successful! Welcome, arya!
+[SUCCESS] Login successful! Welcome, rinku!
 Role: STUDENT
 ```
 

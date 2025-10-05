@@ -480,7 +480,7 @@ public class EnhancedExamSystem {
     }
 
     private static void initializeUsers() {
-        users.add(new User("arya", "arya@119", "arya@email.com", "student"));
+        users.add(new User("rinku", "rinku@123", "rinku@gmail.com", "student"));
         users.add(new User("user", "user123", "user@email.com", "student"));
         users.add(new User("admin", "admin123", "admin@email.com", "admin"));
         users.add(new User("john", "john123", "john@email.com", "student"));

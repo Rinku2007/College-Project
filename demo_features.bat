@@ -142,7 +142,7 @@ echo ===========================================================================
 echo.
 echo 👨‍🎓 STUDENT ACCOUNTS (Full Featured):
 echo ═══════════════════════════════════════
-echo    Username: arya      Password: arya@119     (Primary Test Account)
+echo    Username: rinku      Password: rinku@123     (Primary Test Account)
 echo    Username: user      Password: user123      (Secondary Account)  
 echo    Username: john      Password: john123      (Additional Test User)
 echo    Username: alice     Password: alice123     (Additional Test User)
@@ -166,7 +166,7 @@ echo    • Login as STUDENT to take exams and view personal stats
 echo    • Login as ADMIN to manage users and view system analytics
 echo.
 echo 🎯 RECOMMENDED TESTING FLOW:
-echo    1. Start with 'arya' student account
+echo    1. Start with 'rinku' student account
 echo    2. Take a Practice Mode exam first
 echo    3. Try Timed Mode for realistic experience
 echo    4. Check your statistics and performance

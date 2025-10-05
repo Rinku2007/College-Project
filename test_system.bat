@@ -11,7 +11,7 @@ echo Run the following command to test:
 echo java EnhancedExamSystem
 echo.
 echo Test credentials:
-echo Username: arya    Password: Supriya@119 (after password change)
+echo Username: rinku    Password: vikas@123 (after password change)
 echo Username: admin   Password: admin123
 echo.
 pause
